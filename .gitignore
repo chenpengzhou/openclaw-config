@@ -1,0 +1,12 @@
+# 敏感配置
+*.json
+!*.sample.json
+.env
+credentials/
+config/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
